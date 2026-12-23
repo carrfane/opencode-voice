@@ -73,7 +73,8 @@ can undo the privacy settings.
 
 | Problem | Try |
 |---|---|
-| It can't hear you | System Settings > Privacy & Security > Microphone, then Sound > Input |
+| It can't hear you, or replies with odd words like "you" | In System Settings > Sound > Input, pick your microphone and raise the input volume to 50 or more. Video calls can lower it |
+| It still can't hear you | Allow your terminal or OpenCode in System Settings > Privacy & Security > Microphone |
 | `/voice` is missing | Type `/reload` in OpenCode |
 | Anything else | Run `./install.sh` again. It is safe to repeat |
 
@@ -142,3 +143,8 @@ Rules:
 | `files/private.env` | Settings added to `~/.voicemode/voicemode.env` |
 | `files/voicemode-private.py` | Starts VoiceMode with its transcript files turned off |
 | `files/voice.md` | The `/voice` command |
+
+## License
+
+[MIT](LICENSE). VoiceMode, Whisper and Kokoro are separate projects with their own
+licenses.
